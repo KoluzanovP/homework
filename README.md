@@ -1,2 +1,4 @@
-# homework-master
-A collection of Python, NumPy, Machine Learning, and Data Science homework assignments completed in Jupyter Notebook format.
+# Homework
+
+Jupyter notebooks with homework assignments in Python, NumPy, machine learning and data
+science.
